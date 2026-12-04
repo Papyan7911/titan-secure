@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Icon } from "@/components/icons";
 import { CTASection, PageIntro } from "@/components/page-sections";
 
-export const metadata: Metadata = { title: "Security Equipment", description: "Explore quality security cameras, recorders, sensors, alarm panels, and access control equipment installed by Titan Secure." };
+export const metadata: Metadata = { title: "Security Equipment", description: "Explore quality security cameras, recorders, sensors, alarm panels, smoke machines, and access control equipment installed by Titan Secure." };
 
 const products = [
   { n: "01", icon: "camera" as const, category: "VIDEO SURVEILLANCE", title: "Security cameras", desc: "Indoor, outdoor, doorbell, and specialty cameras in HD and 4K. Chosen for your space, light conditions, and priorities.", tag: "Crisp day & night footage" },
@@ -11,6 +11,7 @@ const products = [
   { n: "04", icon: "lock" as const, category: "ENTRY MANAGEMENT", title: "Access control", desc: "Keypads, card readers, smart locks, and mobile access to help you make entry secure and straightforward.", tag: "Manage access with ease" },
   { n: "05", icon: "shield" as const, category: "THE DETAILS", title: "Accessories & more", desc: "Mounting hardware, cabling, networking, and the finishing touches that help your whole system work together.", tag: "A complete system" },
   { n: "06", icon: "spark" as const, category: "BUILT AROUND YOU", title: "The right fit", desc: "Quality brands selected around your needs and your budget, with expert installation included. No guessing games.", tag: "Expert guidance included" },
+  { n: "07", icon: "spark" as const, category: "INTRUDER PROTECTION", title: "Smoke machines", desc: "Security fog machines release a dense fog when activated, quickly obscuring visibility and helping deter intruders.", tag: "Fast-acting security fog" },
 ];
 
 export default function ProductsPage() {
